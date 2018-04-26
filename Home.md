@@ -1,9 +1,9 @@
 Welcome to the mlb-scoreboard wiki!
 
 To do:
-* Combine scoreboards into one page and eliminate the iframes.
-* Change team codes for teams with weird, unintuitive codes assigned by MILB. (See below.)
-* Retrieve HR hitters from each game's boxscore.json instead of scoreboard.json
+* Combine scoreboards into one page and eliminate the iframes. [High-ish priority]
+* Change team codes for teams with weird, unintuitive codes assigned by MILB. (See below.) [Medium-to-low priority]
+* Retrieve HR hitters from each game's boxscore.json instead of scoreboard.json [Medium-to-low priority]
 
 
 ***
