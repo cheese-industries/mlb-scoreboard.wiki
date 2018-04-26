@@ -9,7 +9,7 @@ To do:
 ***
 
 
-MILB teams with goofy teams codes that we should change if we can:
+MILB teams with goofy team codes that we should change if we can:
 
 AAA  Algodoneros Union Laguna   from VAQ  to    LAG
 
