@@ -2,8 +2,11 @@ Welcome to the mlb-scoreboard wiki!
 
 To do:
 * Combine scoreboards into one page and eliminate the iframes. [High-ish priority]
+* Select teams by MLB affiliate; show Indians affiliates only, for instance. [Medium priority]
 * Change team codes for teams with weird, unintuitive codes assigned by MILB. (See below.) [Medium-to-low priority]
 * Retrieve HR hitters from each game's boxscore.json instead of scoreboard.json [Medium-to-low priority]
+* Select teams by state; show scores including teams in Ohio only, for instance [low-ish priority]
+* Select teams within a certain radius of a given zip code. Example: "Show scores of games including teams within 75 miles of 44720." [Lowest priority]
 
 
 ***
